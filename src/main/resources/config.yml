@@ -1,0 +1,7 @@
+# Drop chances when an Evoker dies.
+# Values are percentages: 0.0 = disabled, 100.0 = guaranteed.
+drops:
+  emerald:
+    chance: 10.0
+  totem:
+    chance: 100.0
