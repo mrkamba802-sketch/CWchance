@@ -1,0 +1,6 @@
+name: CWchance
+version: 1.0.0
+main: com.clacyworld.cwchance.CWchance
+author: ClacyWorld
+api-version: '1.21.4'
+description: Configurable emerald and totem drop chances from evokers.
